@@ -1,6 +1,6 @@
 # Course Project: Image-to-Image Translation (Cityscapes)
 
-> 课程名称：计算机视觉 | 学生姓名：程逸雷 | 学号：1120231315
+> 课程名称：计算机视觉 | 学生姓名：程逸雷 曹相阳| 学号：1120231315 1120233161
 
 This repository is a fork of [pytorch-CycleGAN-and-pix2pix](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix), adapted for the Cityscapes label-to-photo task.
 

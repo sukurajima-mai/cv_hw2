@@ -6,9 +6,13 @@
 
 学生姓名：程逸雷 曹相阳
 
-学号：1120231315
+学号：1120231315 1120233161
 
 提交日期：2025年12月27日
+
+代码仓库：[sukurajima-mai/cv_hw2](https://github.com/sukurajima-mai/cv_hw2)
+
+https://github.com/sukurajima-mai/cv_hw2
 
 ---
 
